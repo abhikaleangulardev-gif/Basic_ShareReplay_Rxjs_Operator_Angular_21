@@ -1,0 +1,14 @@
+<h5 class="text-success my-3">Component Two — shareReplay Cache Demo</h5>
+<table class="table table-bordered table-sm">
+  <thead class="table-dark">
+    <tr><th>#</th><th>Title</th><th>Category</th><th>Price</th></tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of products; let i = index">
+      <td>{{ i + 1 }}</td>
+      <td>{{ p.title }}</td>
+      <td>{{ p.category }}</td>
+      <td>${{ p.price }}</td>
+    </tr>
+  </tbody>
+</table>
